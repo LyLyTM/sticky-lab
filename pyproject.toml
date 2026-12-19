@@ -1,0 +1,8 @@
+[build-system]
+requires=["setuptools"]
+[project]
+name="sticky-lab"
+version="0.1.0"
+description="Sticky Brownian motion exact step simulation lab"
+requires-python=">=3.10"
+dependencies=["numpy"]
